@@ -21,13 +21,14 @@
   </header>
   <main>
     <h1>Privacy policy</h1>
-    <time datetime="2026-12-23">Updated December 23, 2026 · Versions 5.0 and 5.1</time>
+    <time datetime="2026-12-25">Updated December 25, 2026 · Versions 5.0–5.2</time>
     <p class="lead">Simple Siddur works without an account. You can read the bundled prayers offline. Some features use online services, and the app shares usage and crash information by default.</p>
 
     <aside id="choices">
       <h2>Your privacy choices</h2>
       <ul>
         <li><strong>Usage and crash reports.</strong> In Simple Siddur, open Settings → Advanced → Analytics. Turn off either switch independently. Restart the app for the crash reporting change to take full effect.</li>
+        <li><strong>Sponsor reporting.</strong> In version 5.2, when sponsorships are enabled, turning off usage analytics does not stop <a href="#sponsors">separate counts of sponsor views and opens</a>.</li>
         <li><strong>Gemini.</strong> Open Settings → Advanced → AI and turn off Use Gemini. You can still use the suggested questions.</li>
         <li><strong>Location.</strong> On your device, open Settings → Privacy &amp; Security → Location Services → Simple Siddur. Choose Never or turn off Precise Location. Local times and nearby results may be unavailable or less accurate.</li>
         <li><strong>Data requests.</strong> <a href="#contact">Contact Ehud Adler</a> to ask about access, correction or deletion. Turning off sharing affects future collection. It does not erase past reports.</li>
@@ -38,7 +39,7 @@
     <p>The app saves your prayer tradition (nusach), language, calendar and reading preferences locally. It shares saved shul details, cached schedules and calculated calendar information with its widgets on the same device. People who can see a widget may see its contents.</p>
     <p>Tap a filled star in Minyanim to remove a favorite and its saved schedule. The app replaces cached times as it refreshes them. Deleting the app from your device removes its local settings and saved data. Device backups are managed separately through Apple.</p>
 
-    <h2>Yahrzeits and the tefillin mirror in 5.1</h2>
+    <h2>Yahrzeits and the tefillin mirror</h2>
     <p>The app stores memorial names, dates and reminder choices on the device. Widgets and local notifications can show names and dates to anyone who sees your screen. You can turn off alerts in Settings or remove the widget. When you share a file, the selected entries go to the recipients and service you choose. Deleting an entry does not delete copies already shared.</p>
     <p>If you enable Apple Calendar integration, Simple Siddur requests full calendar access to find and update its own events in the calendars you select. Names, dates and alerts may sync through your calendar provider and be visible to people who share that calendar. You can turn off integration for an entry or revoke access in device settings. Revoking access can leave previously created events in the calendar.</p>
     <p>The tefillin mirror uses the front camera with your permission for a live preview. Simple Siddur does not save or upload camera images. You can revoke camera access in device settings.</p>
@@ -57,11 +58,16 @@
     <p>Our custom usage events exclude names, email addresses, question and answer text, prayer passage names, shul names, street addresses and precise coordinates. Firebase Crashlytics receives technical diagnostics, including crash traces, device and app information and installation identifiers, to help fix failures. Firebase App Check uses Apple App Attest to verify requests and limit abuse. Security checks are separate from usage reporting.</p>
     <p>Google applies the <a href="https://support.google.com/analytics/answer/7667196?hl=en">Analytics retention settings</a> to user and event records. Aggregated reports can remain longer. Crashlytics begins deleting crash traces and associated identifiers after 90 days. See <a href="https://firebase.google.com/support/privacy">Firebase privacy and retention</a> for details about installation identifiers and diagnostics.</p>
 
-    <h2>Sponsored listings and links</h2>
-    <p>Some versions support sponsored placements on Home and in a catalog. They appear only when enabled. Simple Siddur selects campaigns by date, without using your prayer preferences, questions or personal activity to target ads. The app saves a local record of the listings available when you open the catalog to flag new or updated entries.</p>
-    <p>Area searches stay on your device. If you already allow location access, selecting Near me uses your current location to calculate distances on your device. The catalog does not send your location or search radius to sponsors or Firebase. Loading images can share your IP address with the image host.</p>
-    <p>With usage analytics on, Firebase Analytics records when you see a sponsored item or your device accepts a request to open its link. These events include campaign, creative and placement IDs. Firebase can associate them with an app installation. Turn off usage analytics under Settings → Advanced → Analytics to stop these events.</p>
-    <p>Sponsored links include campaign information even when usage analytics is off. Opening a link connects you to the destination site, which receives the link parameters and your IP address and applies its own privacy policy. You can use the item’s menu to report an ad by email.</p>
+    <p>In version 5.2, when usage analytics is on, we record requests to Apple to show a rating prompt and whether the request followed opening the app or returning from prayer. Apple does not tell the app whether you saw the prompt, dismissed it or chose a rating.</p>
+
+    <h2 id="sponsors">Sponsored content</h2>
+    <p>Sponsors may appear on a Home card, in the daily bar and in the catalog. We enable and schedule these placements remotely. The two Home placements do not use your prayer preferences. From version 5.2, to decide which catalog listings to show, the app may check your selected prayer tradition, app language and device region on your device. An item's information menu explains which settings apply and lets you report it by email.</p>
+    <p>Area searches and distance calculations stay on your device. Near me uses existing location permission. The catalog does not send precise coordinates, search terms or the selected radius to sponsors or Firebase. To flag changes, the app remembers locally which listings were available when you last opened the catalog.</p>
+    <p><strong>Optional usage analytics.</strong> When enabled, Firebase Analytics receives events for sponsor views and requests your device accepts to open a website or email draft. Events identify the campaign, creative, placement and selected action. Google can associate them with an app installation. Turning off usage analytics stops these Analytics events.</p>
+    <p><strong>Separate business reporting.</strong> Starting with version 5.2, even with usage analytics off, the app counts sponsor views and opens on your device to prepare advertiser reports and reconcile charges. There is no separate switch for these counts. We distinguish website opens from email draft opens. The app cannot tell whether the page loaded, you sent an email or you made a purchase.</p>
+    <p>The device groups counts by UTC day, campaign, creative, placement and action. When there are counts, it tries to send them to Google Cloud Firestore on a later active day. A delayed report may include several days. Each batch has a random ID to prevent double counting, and the server records when it arrived. Counts within one batch can be associated with each other. The report excludes persistent user and device IDs, exact interaction times, email addresses, message contents, coordinates and prayer settings. Google processes network information and App Check verification data.</p>
+    <p>We share totals with sponsors by date, creative, placement and action. We retain reports and summaries for reconciliation, disputes and business records. There is no automatic deletion schedule. We may be unable to identify a particular report using your email address.</p>
+    <p>Loading an image can disclose your IP address to the image host. Opening a website shares your IP address and campaign and link details with that site even if analytics is off. A listing aimed at a specific audience may suggest a preference, including a prayer tradition. Choosing email opens an editable draft. The recipient receives your email address and message only if you send it. The services you open apply their own privacy policies.</p>
 
     <h2>Sharing and retention</h2>
     <p>Simple Siddur does not sell personal information. The services above process information to provide the features described here. Their own privacy and retention terms apply to data they receive. This site is hosted by GitHub Pages, which <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">logs IP addresses for security</a>. These pages have no analytics scripts.</p>
